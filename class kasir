@@ -1,0 +1,31 @@
+import java.util.ArrayList; 
+
+class Kasir {
+    String idKasir;
+    String namaKasir;
+
+    Kasir(String idKasir, String namaKasir) {
+        this.idKasir = idKasir;
+        this.namaKasir = namaKasir;
+    }
+
+    void login() {
+        System.out.println(namaKasir + " login");
+    }
+
+    void logout() {
+        System.out.println(namaKasir + " logout");
+    }
+
+    void prosesTransaksi() {
+        System.out.println("Transaksi diproses oleh " + namaKasir);
+    }
+
+    public static void main(String[] args) {
+        Kasir k1 = new Kasir("K01", "Andi");
+        
+        k1.login();
+        k1.prosesTransaksi();
+        k1.logout();
+    }
+}

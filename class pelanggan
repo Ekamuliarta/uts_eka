@@ -1,0 +1,38 @@
+import java.ulit.ArryList;
+
+class Pelanggan {
+    String idPelanggan;
+    String namaPelanggan;
+    String noHp;
+
+    Pelanggan(String idPelanggan, String namaPelanggan, String noHp) {
+        this.idPelanggan = idPelanggan;
+        this.namaPelanggan = namaPelanggan;
+        this.noHp = noHp;
+    }
+
+    void beliProduk() {
+        System.out.println(namaPelanggan + " membeli produk");
+    }
+}import java.util.ArrayList; 
+class Pelanggan {
+    String idPelanggan;
+    String namaPelanggan;
+    String noHp;
+
+    Pelanggan(String idPelanggan, String namaPelanggan, String noHp) {
+        this.idPelanggan = idPelanggan;
+        this.namaPelanggan = namaPelanggan;
+        this.noHp = noHp;
+    }
+
+    void beliProduk() {
+        System.out.println(namaPelanggan + " membeli produk");
+    }
+
+    
+    public static void main(String[] args) {
+        Pelanggan p1 = new Pelanggan("P01", "Budi", "08123456789");
+        p1.beliProduk();
+    }
+}

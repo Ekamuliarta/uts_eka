@@ -1,0 +1,37 @@
+import java.util.ArrayList;
+
+class Produk {
+    String idProduk;
+    String namaProduk;
+    int harga;
+    int stok;
+
+    Produk(String idProduk, String namaProduk, int harga, int stok) {
+        this.idProduk = idProduk;
+        this.namaProduk = namaProduk;
+        this.harga = harga;
+        this.stok = stok;
+    }
+
+    void tambahStok(int jumlah) {
+        stok += jumlah;
+        System.out.println("Stok " + namaProduk + " ditambah " + jumlah + ". Stok sekarang: " + stok);
+    }
+
+    void kurangiStok(int jumlah) {
+        if (stok >= jumlah) {
+            stok -= jumlah;
+            System.out.println("Stok " + namaProduk + " dikurangi " + jumlah + ". Stok sekarang: " + stok);
+        } else {
+            System.out.println("Stok tidak cukup!");
+        }
+    }
+
+    public static void main(String[] args) {
+        Produk p1 = new Produk("BRG01", "Kopi", 5000, 10);
+        
+        System.out.println("Produk: " + p1.namaProduk + " | Harga: " + p1.harga);
+        p1.tambahStok(5);
+        p1.kurangiStok(3);
+    }
+}

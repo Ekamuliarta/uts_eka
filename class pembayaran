@@ -1,0 +1,32 @@
+import java.util.ArrayList; 
+
+class Pembayaran {
+    String idPembayaran;
+    String metodeBayar;
+    int jumlahBayar;
+    int kembalian;
+
+    Pembayaran(String idPembayaran, String metodeBayar, int jumlahBayar) {
+        this.idPembayaran = idPembayaran;
+        this.metodeBayar = metodeBayar;
+        this.jumlahBayar = jumlahBayar;
+    }
+
+    void prosesBayar() {
+        System.out.println("Pembayaran menggunakan " + metodeBayar);
+    }
+
+    void hitungKembalian(int totalHarga) {
+        kembalian = jumlahBayar - totalHarga;
+        System.out.println("Total Belanja: Rp" + totalHarga);
+        System.out.println("Uang Dibayar: Rp" + jumlahBayar);
+        System.out.println("Kembalian    : Rp" + kembalian);
+    }
+
+    public static void main(String[] args) {
+        Pembayaran bayar1 = new Pembayaran("B01", "Tunai", 100000);
+        
+        bayar1.prosesBayar();
+        bayar1.hitungKembalian(75000);
+    }
+}
